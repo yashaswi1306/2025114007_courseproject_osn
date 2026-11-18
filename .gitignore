@@ -1,6 +1,6 @@
-scheduler
-worker
-client
+/scheduler
+/worker
+/client
 tests/*
 !tests/*.c
 !tests/Makefile
