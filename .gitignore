@@ -1,0 +1,11 @@
+scheduler
+worker
+client
+tests/*
+!tests/*.c
+!tests/Makefile
+cache/
+cache_*/
+*.dSYM/
+*.zip
+.DS_Store
