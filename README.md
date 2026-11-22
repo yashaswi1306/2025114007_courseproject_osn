@@ -6,3 +6,4 @@ client_handler.c deals with client sessions on the scheduler side, the login, di
 added client_queries.c. It handles the client commands that look at or change things: nodes, status, logs, cancel, migrate, crons
 
 added the struct containing info for client in client.h
+commands.c basically turns what the user is typinf into msgs for the scheduler
