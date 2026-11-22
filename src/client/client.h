@@ -25,4 +25,7 @@ struct client_info {
 int valid_username(const char *name);  // 1 to 31 allowed characters
 int run_command(const char *line);  // 0 ok, 1 quit, -1 lost the scheduler
 
+// the one client, lives in main.c
+extern struct client_info me;
+
 #endif
