@@ -7,3 +7,4 @@ added client_queries.c. It handles the client commands that look at or change th
 
 added the struct containing info for client in client.h
 commands.c basically turns what the user is typinf into msgs for the scheduler
+wrote main.c for client. definesthe entry point for the client; the logina nd the prompt that shows the Event lines as they arrive 
