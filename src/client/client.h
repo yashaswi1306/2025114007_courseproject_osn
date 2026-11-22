@@ -21,4 +21,8 @@ struct client_info {
     char last_char;      // last char of log output we printed
 };
 
+// commands.c
+int valid_username(const char *name);  // 1 to 31 allowed characters
+int run_command(const char *line);  // 0 ok, 1 quit, -1 lost the scheduler
+
 #endif
