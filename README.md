@@ -11,3 +11,4 @@ wrote main.c for client. definesthe entry point for the client; the logina nd th
 
 added tests:
 counter_ckpt.c counts to 20 and saves a checkpoint a each step for mugration to resume
+added cpu_burner.c it's a test job that spins forever so the time limit has to kill it
