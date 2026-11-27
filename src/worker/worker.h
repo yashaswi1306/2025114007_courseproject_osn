@@ -1,4 +1,3 @@
-// worker data structures and the functions each worker file provides
 #ifndef WORKER_H
 #define WORKER_H
 
