@@ -77,7 +77,7 @@ static int reserved_for_other(struct worker *w, const struct job *j)
 }
 
 // compare two workers and decide which one is better for this job (spec 4D + 13)
-static int better_worker(const struct worker *a, const struct worker *b,mconst struct job *j, char *why, size_t why_size)
+static int better_worker(const struct worker *a, const struct worker *b,const struct job *j, char *why, size_t why_size)
 {
     // 1. an idle worker is preferred because the job can start without competing with other jobs
     int a_idle = (a->running_jobs == 0);
