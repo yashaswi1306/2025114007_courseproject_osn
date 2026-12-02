@@ -45,8 +45,7 @@ int count_queued(void)
 // check if a job has reached a final state and cannot change anymore
 int job_is_finished(const struct job *j)
 {
-    return j->state == JOB_COMPLETED || j->state == JOB_FAILED ||
-           j->state == JOB_CANCELLED || j->state == JOB_FAILED_PERMANENT;
+    return j->state == JOB_COMPLETED || j->state == JOB_FAILED || j->state == JOB_CANCELLED || j->state == JOB_FAILED_PERMANENT;
 }
 
 // send an event to all clients logged in as this user
@@ -221,8 +220,7 @@ static struct job *free_job_slot(void)
 }
 
 // create a new job using the user's submit request
-struct job *new_job(const char *user, const struct msg_submit_req *req,
-                    const int *deps, int num_deps, int cron_id)
+struct job *new_job(const char *user, const struct msg_submit_req *req,const int *deps, int num_deps, int cron_id)
 {
     struct job *j = free_job_slot();
     if (j == NULL) {
